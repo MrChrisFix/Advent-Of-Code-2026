@@ -6,10 +6,10 @@ StartParams DaysExecutor::getParamsFromUser()
 	StartParams params;
 	char ans;
 	int day;
-	cout << "Which day would you like to do? [1-25] ";
+	cout << "Which day would you like to do? [1-12] ";
 	cin >> day;
 
-	if (day < 1 || day > 26)
+	if (day < 1 || day > 12)
 	{
 		cout << "Wrong number!\n";
 		throw -1;
@@ -35,7 +35,7 @@ void DaysExecutor::execute()
 {
 	if (doAll)
 	{
-		for (int i = 1; i <= 25; i++)
+		for (int i = 1; i <= 12; i++)
 		{
 			doDay(i);
 		}
@@ -116,45 +116,6 @@ void DaysExecutor::doDay(int dayNumber)
 		break;
 	case 12:
 		Day12(input);
-		break;
-	case 13:
-		Day13(input);
-		break;
-	case 14:
-		Day14(input);
-		break;
-	case 15:
-		Day15(input);
-		break;
-	case 16:
-		Day16(input);
-		break;
-	case 17:
-		Day17(input);
-		break;
-	case 18:
-		Day18(input);
-		break;
-	case 19:
-		Day19(input);
-		break;
-	case 20:
-		Day20(input);
-		break;
-	case 21:
-		Day21(input);
-		break;
-	case 22:
-		Day22(input);
-		break;
-	case 23:
-		Day23(input);
-		break;
-	case 24:
-		Day24(input);
-		break;
-	case 25:
-		Day25(input);
 		break;
 
 	default:
